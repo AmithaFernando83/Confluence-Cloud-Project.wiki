@@ -10,3 +10,6 @@ Over the years I have participated in countless events.  Here are some events I 
 ![image](https://user-images.githubusercontent.com/100200378/158510542-7d9c6d49-0d36-46bb-865a-8e80f956f502.png)
 
 ![image](https://user-images.githubusercontent.com/100200378/158510567-f390b744-1c44-4ea1-9c39-7fa97d691d2a.png)
+
+![Krsna_23Oct](https://user-images.githubusercontent.com/100200378/158514666-588d6de3-a205-45a5-8e22-88b88de46975.jpg)
+
